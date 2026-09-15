@@ -13,7 +13,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/adiscope/Adiscope-iOS-Pangle.git", exact: "5.4.0"),
+        .package(url: "https://github.com/adiscope/Adiscope-iOS-Pangle.git", exact: "5.5.0"),
     ],
     targets: [
         .target(
@@ -26,8 +26,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdiscopeMediaPangle",
-            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.4.0/AdiscopeMediaPangle.zip",
-            checksum: "571beded5918ebd92599d9ab8ecb494c8e4d4e15afe4d02b0e04e8b5a11b5e51"
+            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.5.0/AdiscopeMediaPangle.zip",
+            checksum: "0e8aabd962a1866c72349aae0f533965eb0bec4bf4d60483ae11d464d82bc63d"
         ),
     ]
 )

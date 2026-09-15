@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adiscope/Adiscope-iOS-Pangle.git",
       "state" : {
-        "revision" : "d7672d6aabe5c195d6f6cd10847e3e1021e4aa74",
-        "version" : "5.4.0"
+        "revision" : "fb7ff51e52b7ea7bb0bd99b8fdc40e09b38e2714",
+        "version" : "5.5.0"
       }
     }
   ],
