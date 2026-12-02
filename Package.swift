@@ -5,7 +5,7 @@ import PackageDescription
 
 let package = Package(
     name: "AdiscopeMediaPangle",
-    platforms: [.iOS(.v12)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(
             name: "AdiscopeMediaPangle",
@@ -13,21 +13,21 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/adiscope/Adiscope-iOS-Pangle.git", exact: "5.5.0"),
+        .package(url: "https://github.com/bytedance/AdsGlobalPackage.git", exact: "8.4.0-release.8"),
     ],
     targets: [
         .target(
             name: "AdiscopeMediaPangleTarget",
             dependencies: [
                 .target(name: "AdiscopeMediaPangle"),
-                .product(name: "AdiscopeWithPangle", package: "Adiscope-iOS-Pangle"),
+                .product(name: "AdsGlobalPackage", package: "AdsGlobalPackage"),
             ],
             path: "Sources"
         ),
         .binaryTarget(
             name: "AdiscopeMediaPangle",
-            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.5.0/AdiscopeMediaPangle.zip",
-            checksum: "0e8aabd962a1866c72349aae0f533965eb0bec4bf4d60483ae11d464d82bc63d"
+            url: "https://github.com/adiscope/AdiscopeMediaPangle-SwiftPackageManager/releases/download/5.7.0-rc.1/AdiscopeMediaPangle.xcframework.zip",
+            checksum: "e356767b89f4feaad09a7d4c659e0ed8129e1666ee1e3f0c1550c434cf09b4cd"
         ),
     ]
 )
